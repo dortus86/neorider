@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>NeoRide Patinetes Elétricos</title>
+</head>
+<body>
+<!--     
+    <div id="preloader">
+        <svg width="352" height="228" viewBox="0 0 352 228" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g id="neoride-logo">
+                <path id="neo-n" d="M125.519 96.5C127.714 96.5001 129.724 97.0386 131.538 98.1191L131.876 98.3213C133.545 99.3575 134.88 100.725 135.876 102.417H135.875C136.96 104.228 137.5 106.244 137.5 108.453V126.5H131.749V109.497C131.749 108.153 131.422 106.945 130.773 105.86C130.119 104.767 129.247 103.907 128.152 103.272L128.146 103.27C127.059 102.622 125.848 102.296 124.5 102.296C123.172 102.296 121.959 102.621 120.85 103.271L120.848 103.272C119.753 103.907 118.881 104.767 118.227 105.86C117.578 106.945 117.251 108.153 117.251 109.497V126.5H111.5V97.29H117.251V99.9707C118.125 99.0735 119.145 98.3292 120.311 97.7402C121.912 96.9121 123.651 96.5 125.519 96.5Z" fill="#555555" stroke="#555555" />
+                <path id="neo-e2" d="M155.044 96.5C157.228 96.5 159.241 96.9507 161.074 97.8584C162.918 98.7436 164.492 99.9844 165.792 101.576H165.793C167.111 103.167 168.088 105.012 168.724 107.102H168.723C169.379 109.196 169.618 111.43 169.445 113.801L169.412 114.265H146.617C146.868 115.579 147.335 116.762 148.019 117.816L148.321 118.251C149.051 119.236 149.942 120.033 150.995 120.646L151.224 120.772C152.377 121.385 153.648 121.7 155.047 121.717C156.639 121.716 158.07 121.306 159.353 120.487C160.644 119.644 161.693 118.494 162.498 117.025L162.681 116.691L163.052 116.779L167.854 117.918L168.441 118.057L168.196 118.607C167.036 121.213 165.283 123.352 162.945 125.017L162.943 125.018C160.592 126.672 157.954 127.5 155.044 127.5C152.368 127.5 149.916 126.801 147.699 125.402L147.697 125.401C145.51 124.008 143.759 122.144 142.446 119.816L142.444 119.812C141.147 117.457 140.5 114.859 140.5 112.028C140.5 109.882 140.876 107.872 141.632 106.006C142.384 104.131 143.418 102.484 144.735 101.071V101.07C146.071 99.638 147.623 98.5174 149.387 97.7119C151.158 96.9033 153.046 96.5 155.044 96.5ZM155.044 101.77C153.558 101.77 152.205 102.136 150.974 102.866C149.732 103.603 148.701 104.602 147.88 105.868C147.178 106.96 146.707 108.171 146.469 109.508H163.636C163.439 108.208 162.982 107.016 162.266 105.928L162.107 105.69C161.312 104.534 160.324 103.603 159.141 102.894C157.89 102.144 156.528 101.77 155.044 101.77Z" fill="#555555" stroke="#555555" />
+                <path id="neo-o" d="M186 96.5C188.668 96.5 191.103 97.1993 193.295 98.5986H193.296C195.496 99.9919 197.242 101.867 198.532 104.214H198.533C199.847 106.57 200.5 109.178 200.5 112.028C200.5 114.157 200.126 116.157 199.372 118.022C198.669 119.764 197.71 121.32 196.496 122.687L196.25 122.957C194.936 124.371 193.399 125.483 191.641 126.288C189.892 127.098 188.01 127.5 186 127.5C183.332 127.5 180.887 126.8 178.677 125.401L178.675 125.4C176.494 124.007 174.749 122.143 173.44 119.816L173.438 119.812C172.144 117.456 171.5 114.859 171.5 112.028C171.5 109.882 171.874 107.872 172.628 106.006C173.378 104.131 174.409 102.484 175.722 101.071C177.054 99.6387 178.6 98.5176 180.359 97.7119C182.125 96.9031 184.008 96.5 186 96.5ZM186 102.282C184.341 102.282 182.863 102.729 181.549 103.619L181.545 103.621C180.218 104.502 179.162 105.681 178.378 107.167C177.596 108.648 177.204 110.265 177.204 112.028C177.204 113.848 177.606 115.492 178.402 116.969C179.203 118.434 180.275 119.594 181.618 120.457L181.87 120.61C183.139 121.35 184.513 121.718 186 121.718C187.661 121.718 189.141 121.28 190.455 120.407C191.802 119.506 192.857 118.327 193.621 116.863L193.622 116.861C194.404 115.38 194.796 113.772 194.796 112.028C194.796 110.247 194.394 108.622 193.596 107.143L193.594 107.139C192.81 105.653 191.755 104.474 190.428 103.593C189.113 102.719 187.641 102.282 186 102.282Z" fill="#555555" stroke="#555555" />
+                <path id="neo-r" d="M218.963 96.5C220.057 96.5 221.116 96.6469 222.139 96.9424L222.664 97.0947L222.466 97.6045L220.622 102.344L220.45 102.786L219.999 102.638C219.303 102.408 218.633 102.296 217.986 102.296C216.721 102.296 215.564 102.62 214.505 103.267L214.503 103.268C213.457 103.899 212.621 104.758 211.993 105.853C211.37 106.938 211.056 108.149 211.056 109.497V126.5H205.5V97.29H211.056V99.9336C211.814 99.1307 212.687 98.4508 213.673 97.8965L213.957 97.7422C215.496 96.9133 217.167 96.5 218.963 96.5Z" fill="#555555" stroke="#555555" />
+                <path id="neo-i" d="M231.231 97.2471V126.5H225.715V97.2471H231.231ZM228.5 87.5C229.33 87.5 230.051 87.7965 230.63 88.3828C231.213 88.9728 231.5 89.7149 231.5 90.5713C231.5 91.4242 231.214 92.1622 230.636 92.751L230.637 92.752C230.073 93.3445 229.358 93.6415 228.527 93.6416C227.683 93.6416 226.952 93.3479 226.37 92.7588C225.787 92.1688 225.5 91.4275 225.5 90.5713C225.5 89.7149 225.787 88.9728 226.37 88.3828C226.949 87.7965 227.67 87.5 228.5 87.5Z" fill="#555555" stroke="#555555" />
+                <path id="neo-d" d="M265.5 83.5V126.768H259.783V123.117C258.932 124.215 257.905 125.144 256.704 125.901C255.004 126.973 253.018 127.5 250.767 127.5C248.662 127.5 246.685 127.103 244.841 126.304C243.006 125.509 241.382 124.412 239.972 123.016L239.967 123.011C238.575 121.595 237.483 119.965 236.691 118.124C235.896 116.274 235.5 114.29 235.5 112.179C235.5 110.199 235.848 108.331 236.547 106.581L236.691 106.232C237.483 104.373 238.575 102.741 239.969 101.343C241.38 99.9266 243.005 98.8197 244.841 98.0244C246.685 97.2256 248.662 96.8281 250.767 96.8281C253.018 96.8281 255.004 97.3553 256.704 98.4268C257.905 99.1836 258.932 100.113 259.783 101.211V83.5H265.5ZM250.823 102.421C249.058 102.421 247.464 102.857 246.03 103.728L246.031 103.729C244.607 104.604 243.467 105.783 242.609 107.271L242.608 107.273C241.758 108.732 241.329 110.364 241.329 112.179C241.329 113.99 241.765 115.63 242.634 117.107L242.802 117.38C243.656 118.724 244.758 119.804 246.113 120.627H246.112C247.549 121.481 249.116 121.907 250.823 121.907C252.591 121.907 254.09 121.478 255.344 120.64C256.631 119.772 257.621 118.604 258.314 117.123L258.317 117.118C259.031 115.632 259.391 113.989 259.391 112.179C259.391 110.329 259.03 108.676 258.318 107.212L258.317 107.21C257.606 105.728 256.606 104.569 255.32 103.72L255.313 103.715C254.059 102.858 252.57 102.421 250.823 102.421Z" fill="#555555" stroke="#555555" />
+                <path id="neo-e1" d="M284.044 96.5C286.228 96.5 288.241 96.9507 290.074 97.8584C291.918 98.7436 293.492 99.9844 294.792 101.576H294.793C296.111 103.167 297.088 105.012 297.724 107.102H297.723C298.379 109.196 298.618 111.43 298.445 113.801L298.412 114.265H275.617C275.868 115.579 276.335 116.762 277.019 117.816L277.321 118.251C278.051 119.236 278.942 120.033 279.995 120.646L280.224 120.772C281.377 121.385 282.648 121.7 284.047 121.717C285.639 121.716 287.07 121.306 288.353 120.487C289.644 119.644 290.693 118.494 291.498 117.025L291.681 116.691L292.052 116.779L296.854 117.918L297.441 118.057L297.196 118.607C296.036 121.213 294.283 123.352 291.945 125.017L291.943 125.018C289.592 126.672 286.954 127.5 284.044 127.5C281.368 127.5 278.916 126.801 276.699 125.402L276.697 125.401C274.51 124.008 272.759 122.144 271.446 119.816L271.444 119.812C270.147 117.457 269.5 114.859 269.5 112.028C269.5 109.882 269.876 107.872 270.632 106.006C271.384 104.131 272.418 102.484 273.735 101.071V101.07C275.071 99.638 276.623 98.5174 278.387 97.7119C280.158 96.9033 282.046 96.5 284.044 96.5ZM284.044 101.77C282.558 101.77 281.205 102.136 279.974 102.866C278.732 103.603 277.701 104.602 276.88 105.868C276.178 106.96 275.707 108.171 275.469 109.508H292.636C292.439 108.208 291.982 107.016 291.266 105.928L291.107 105.69C290.312 104.534 289.324 103.603 288.141 102.894C286.89 102.144 285.528 101.77 284.044 101.77Z" fill="#555555" stroke="#555555" />
+                <path id="neo-circle" d="M78.5 83.5C92.3071 83.5 103.5 94.6929 103.5 108.5C103.5 122.307 92.3071 133.5 78.5 133.5C64.6929 133.5 53.5 122.307 53.5 108.5C53.5 94.6929 64.6929 83.5 78.5 83.5ZM78.5 88.1924C67.2843 88.1924 58.1924 97.2843 58.1924 108.5C58.1924 116.094 62.3611 122.712 68.5342 126.196V106.329H72.3184V127.848C74.2677 128.47 76.3443 128.808 78.5 128.808C89.7157 128.808 98.8076 119.716 98.8076 108.5C98.8076 100.906 94.6392 94.2866 88.4658 90.8027V110.484H84.6816V89.1514C82.7324 88.5291 80.6556 88.1924 78.5 88.1924Z" fill="#555555" stroke="#555555" />
+            </g>
+        </svg>
+    </div> -->
+
+    <header>
+
+        <div class="header container">
+            <div class="logo" id="logo">
+                <img src="./img/neorider.svg" alt="logo neorider">
+            </div>
+            <nav class="navegacao" id="nav">
+                <button id="btn-mobile">
+                    <span id="hamburguer"></span>
+                </button>
+                <ul id="menu">
+                    <li><a href="#">Loja</a></li>
+                    <li><a href="#">Especificações</a></li>
+                    <li><a href="#">Avaliações</a></li>
+                    <li><a href="#">Características</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <section class="chamada container">
+            <div class="estrela-avaliacao js-estrela-avaliacao">
+                <div class="estrela">
+                    <img src="./img/star.svg" alt="estrelas">
+                </div>
+                <h4>4,9/5</h4>
+            </div>
+            <h1 class="chamada-titulo js-chamada-titulo">Tecnologia Que Move Você.</h1>
+            <h2 class="chamada-subtitulo js-chamada-subtitulo">Flux 500 Patinete Elétrico</h2>
+            <a href="#" class="js-chamada-btn">Compre Agora</a>
+        </section>
+
+    </header>
+<!-- 
+    <section class="parceiros container">
+        <div class="parceiros-container">
+            <div class="parceiro-img">
+                <img src="./img/parceiro1.svg" alt="logo As Seen In">
+            </div>
+            <div class="parceiro-img">
+                <img src="./img/parceiro2.svg" alt="Logo Vogue">
+            </div>
+            <div class="parceiro-img">
+                <img src="./img/parceiro3.svg" alt="Logo Forbes">
+            </div>
+            <div class="parceiro-img">
+                <img src="./img/parceiro4.svg" alt="logo">
+            </div>
+            <div class="parceiro-img">
+                <img src="./img/parceiro5.svg" alt="Logo Naspers">
+            </div>
+            <div class="parceiro-img">
+                <img src="./img/parceiro6.svg" alt="Logo Cosmopolitan">
+            </div>
+        </div>
+    </section> 
+
+    <section class="patinete-descricao container">
+        <div class="imagens-container js-imagens-container">
+            <div class="imagem1">
+                <img src="./img/scooter1.jpg" alt="patinete de frente">
+            </div>
+            <div class="imagem2">
+                <img src="./img/scooter2.jpg" alt="patinete traseira">
+            </div>
+            <div class="imagem3">
+                <img src="./img/scooter3.jpg" alt="patinete de lado">
+            </div>
+        </div>
+        <div class="descricao-texto">
+            <div class="bloco1">
+                <div class="descrição-texto-estrelas js-descrição-texto-estrelas">
+                    <img src="./img/star.svg" alt="estrelas">
+                    <h4 class="classificacao">4,9/5</h4>
+                </div>
+                <h1 class="js-chamada-titulo2">Flux 500 Patinete Elétrico</h1>
+                <h3 class="tag js-tag">Mais Vendida</h3>
+                <h4 class="preco js-preco">R$2503</h4>
+                <p class="texto1 js-texto1">Flux 500 une tecnologia avançada e design urbano. Seu motor elétrico garante aceleração suave, velocidade estável e mobilidade prática, com estrutura leve e resistente para o dia a dia.</p>
+                <p class="texto2 js-texto1">Freios preciso, LED e bateria duradoura garantem segurança e conforto em cada trajeto.</p>
+            </div>
+            <a class="js-add-carrinho" href="#">Adicionar ao Carrinho</a>
+        
+        </div>
+    </section>
+    
+    <section class="especificacoes">
+        <div class="especificacoes-container container">
+            <h1 class="espec-titulo js-chamada-titulo">Especificações</h1>
+            <p class="espec-sub js-chamada-subtitulo">Detalhes técnicos mais aprofundados</p>
+            <div class="espec-imagens">
+                <div class="espec-card js-espec-imagens">
+                    <div class="card-img">
+                        <img src="./img/esp1.jpg" alt="carregador de patinete">
+                    </div>
+                    <h2 class="js-spec-card-sub">Tempo de carga</h2>
+                    <p class="js-spec-card-parag">4 horas</p>
+                </div>
+                <div class="espec-card js-espec-imagens">
+                    <div class="card-img">
+                        <img src="./img/esp2.jpg" alt="carregador de patinete">
+                    </div>
+                    <h2 class="js-spec-card-sub">Potência</h2>
+                    <p class="js-spec-card-parag">350W (ou X Watts)</p>
+                </div>
+                <div class="espec-card js-espec-imagens">
+                    <div class="card-img">
+                        <img src="./img/esp3.jpg" alt="carregador de patinete">
+                    </div>
+                    <h2 class="js-spec-card-sub">Bateria que dura</h2>
+                    <p class="js-spec-card-parag">Até 40 km por carga</p>
+                </div>
+                <div class="espec-card js-espec-imagens">
+                    <div class="card-img">
+                        <img src="./img/esp4.jpg" alt="carregador de patinete">
+                    </div>
+                    <h2 class="js-spec-card-sub">Dimensões</h2>
+                    <p class="js-spec-card-parag">[dobrado] 40 centímetros, [desdobrado] 76 centímetros</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="depoimentos">
+
+        <div class="depoimentos-container container active">
+            <div class="dep-star">
+                <img src="./img/star.svg" alt="estralas">
+            </div>
+            <h1 class="depoimento">Design incrível, silencioso e super econômico no dia a dia.</h1>
+        </div>
+
+        <div class="depoimentos-container container">
+            <div class="dep-star">
+                <img src="./img/star.svg" alt="estralas">
+            </div>
+            <h1 class="depoimento">Nunca pensei que andar pela cidade pudesse ser tão divertido!</h1>
+        </div>
+
+        <div class="depoimentos-container container">
+            <div class="dep-star">
+                <img src="./img/star.svg" alt="estralas">
+            </div>
+            <h1 class="depoimento">Confortável, estável e muito seguro, superou minhas expectativas.</h1>
+        </div>
+
+        <div class="depoimentos-container container">
+            <div class="dep-star">
+                <img src="./img/star.svg" alt="estralas">
+            </div>
+            <h1 class="depoimento">É liberdade em duas rodas, não troco por outro meio de transporte!</h1>
+        </div>
+
+        <div class="depoimentos-container container">
+            <div class="dep-star">
+                <img src="./img/star.svg" alt="estralas">
+            </div>
+            <h1 class="depoimento">Mobilidade prática e sustentável, não vivo mais sem o meu patinete.</h1>
+        </div>
+
+    <div class="arrows">
+        <button class="arrow-btn" id="prev">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#ffffff" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+            </svg>
+        </button>
+        <button class="arrow-btn" id="next">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#ffffff" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+            </svg>
+        </button>
+    </div>
+
+    <div class="indicators">
+        <div class="dots">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+
+    </section>
+
+    <section class="assinatura">
+        <div class="assinatura-container container">
+
+            <div class="assinatura-conteudo">
+                <h2 class="assunatura-titulo js-imagens-container">Nossa assinatura</h2>
+                <p class="assinatura-paragrafo js-ass-par">Nós projetamos e construímos produtos excepcionais que proporcionam experiências.</p>
+                <a href="#" class="assinatura-btn js-spec-card-sub">Veja a diferença</a>
+            </div>
+
+            <div class="assinatura-img js-chamada-titulo2">
+                <img src="./img/img-ass.jpg" alt="Patinete carregando mostrando as características">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="imagem-dec">
+        <div>
+            <img src="./img/Rectangle.jpg" alt="Homem andando de patinete em céu noturno">
+        </div>
+    </section>
+
+    <section class="produtos-relacionados">
+        <div class="produtos-relacionados-container container">
+            <h1 class="prod-rel-titulo js-imagens-container">Produtos Relacionados</h1>
+            
+            <div class="produtos-rel-img">
+
+                <div class="produto-rel-card js-produto-left">
+                    <div class="produto-rel-card-img">
+                        <img class="scooter1 active" src="./img/scooter-branca.jpg" alt="Patinete Branco">
+                        <img class="scooter1" src="./img/scooter-verde-claro.jpg" alt="Patinete verde claro">
+                    </div>
+                    <div class="produto-conteudo">
+                        <h2>VoltX</h2>
+                        <div class="classificacao">
+                            <span>
+                                4,9/5
+                            </span>
+                            <div class="class-star">
+                                <img src="./img/estrela.svg" alt="estrela">
+                            </div>
+                        </div>
+                    </div>
+                    <p>R$1245</p>
+                    <form>
+                        <label class="radio branco js-radio1">
+                            <input type="radio" name="opcao" value="1">
+                            <span class="checkmark"></span>
+                        </label>
+                    
+                        <label class="radio verde-claro js-radio1">
+                            <input type="radio" name="opcao" value="2">
+                            <span class="checkmark"></span>
+                        </label>
+                    </form>
+                </div>
+
+                <div class="produto-rel-card js-produto-right">
+                    <div class="produto-rel-card-img">
+                        <img class="scooter2 active" src="./img/scrooter-preta.jpg" alt="Patinete Preto">
+                        <img class="scooter2" src="./img/scooter-verde-escuro.jpg" alt="Patinete verde escuro">
+                    </div>
+                    <div class="produto-conteudo">
+                        <h2>AeroVolt</h2>
+                        <div class="classificacao">
+                            <span>
+                                5/5
+                            </span>
+                            <div class="class-star">
+                                <img src="./img/estrela.svg" alt="estrela">
+                            </div>
+                        </div>
+                    </div>
+                    <p>R$1569</p>
+                    <form>
+                        <label class="radio preto js-radio2">
+                            <input type="radio" name="opcao" value="1">
+                            <span class="checkmark2"></span>
+                        </label>
+                    
+                        <label class="radio verde-escuro js-radio2">
+                            <input type="radio" name="opcao" value="2">
+                            <span class="checkmark2"></span>
+                        </label>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="caracteristicas">
+        <div class="caracteristicas-container container">
+            <h1 class="js-estrela-avaliacao">Características</h1>
+
+            <div class="caracteristicas-card-container">
+                <div class="caracteristicas-card js-chamada-titulo">
+                    <div class="carac-card">
+                        <div class="carac-card-img">
+                            <img src="./img/carac1.jpg" alt="homem andando de patinete">
+                        </div>
+                        <h2 class="carac-card-sub">Pneus Resistentes</h2>
+                        <p class="carac-card-paragrafo">Viagem segura, mesmo em estradas desgastadas</p>
+                    </div>
+                </div>
+
+                <div class="caracteristicas-card js-chamada-subtitulo">
+                    <div class="carac-card">
+                        <div class="carac-card-img">
+                            <img src="./img/carac2.jpg" alt="homem andando de patinete">
+                        </div>
+                        <h2 class="carac-card-sub">Design Dobrável</h2>
+                        <p class="carac-card-paragrafo">Perfeito para quem mora em grandes centros urbanos</p>
+                    </div>
+                </div>
+
+                <div class="caracteristicas-card js-chamada-btn">
+                    <div class="carac-card">
+                        <div class="carac-card-img">
+                            <img src="./img/carac3.jpg" alt="homem andando de patinete">
+                        </div>
+                        <h2 class="carac-card-sub">Bateria Durável</h2>
+                        <p class="carac-card-paragrafo">Até 40 km por carga</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="comprar-btn js-add-carrinho">Compre Agora</a>
+
+        </div>
+    </section>
+    
+    <section class="depoimentos2">
+        <div class="depoimentos2-container container">
+            <h1 class="js-estrela-avaliacao">Depoimentos</h1>
+            <p class="js-chamada-titulo">Siga-nos nas redes sociais @neoride_ofc</p>
+            <div class="depoimentos2-img-container">
+                <div class="depoimentos2-img js-chamada-subtitulo">
+                    <img src="./img/dep1.jpg" alt="">
+                </div>
+                <div class="depoimentos2-img js-chamada-btn">
+                    <img src="./img/dep2.jpg" alt="">
+                </div>
+                <div class="depoimentos2-img js-add-carrinho">
+                    <img src="./img/dep3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="detalhe">
+        <div class="detalhe-container container">
+            <div class="detalhe-content js-imagens-container">
+                <div class="detalhe-icon">
+                    <img src="./img/scooter-icon.svg" alt="icone scooter">
+                </div>
+                <h2>Desenvolvido com alto padrão de qualidade.</h2>
+            </div>
+
+            <div class="detalhe-logo js-estrela-avaliacao">
+                <img src="./img/neorider-icon.svg" alt="icone neorider">
+            </div>
+
+            <div class="detalhe-content js-descrição-texto-estrelas">
+                <div class="detalhe-icon">
+                    <img src="./img/call-icon.svg" alt="icone atendente">
+                </div>
+                <h2>Acreditamos na comunicação transparente</h2>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="footer-container container">
+            <div class="footer-img">
+                <img src="./img/footer-img.jpg" alt="Garoto pilotando patinete">
+            </div>
+            <h1 class="footer-h1">Conecte-se</h1>
+            <div class="redes">
+                <img src="./img/square-facebook.svg" alt="facebook">
+                <img src="./img/instagram.svg" alt="instagram">
+                <img src="./img/x-twitter.svg" alt="x-twitter">
+                <img src="./img/linkedinn.svg" alt="linkedin">
+            </div>
+            <div class="contato">
+                <p>Fale conosco</p>
+                <p>contato@neoride.com</p>
+                <p>+55 81 999999999</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#">Suporte</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Entrega</a></li>
+                    <li><a href="#">Garantia</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Torne-se PRO</a></li>
+                </ul>
+            </div>
+            <div class="sobre">
+                <h2>Sobre nós</h2>
+                <p>Somos uma marca de patinetes elétricos de ponta, comprometida em revolucionar a mobilidade urbana com veículos sustentáveis, elegantes e de alto desempenho</p>
+            </div>
+        </div>
+    </footer> -->
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="./script.js"></script>
+</body>
+</html>

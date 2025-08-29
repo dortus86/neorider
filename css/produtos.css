@@ -1,0 +1,134 @@
+.produtos-relacionados-container {
+    margin-top: 80px;
+}
+
+.prod-rel-titulo {
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: var(--preto1);
+}
+
+.produtos-rel-img {
+    margin-top: 36px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.produto-rel-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.produto-rel-card-img img {
+    border-radius: 8px;
+}
+
+.produto-conteudo {
+    margin-top: 24px;
+    display: flex;
+    justify-content:space-between;
+}
+
+.produto-conteudo h2 {
+    font-size: 1.125rem;
+    color: var(--preto1);
+    font-weight: 600;
+}
+
+.classificacao {
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+}
+
+.produto-rel-card p {
+    margin-top: 4px;
+    color: var(--preto4);
+}
+
+/* Esconde o radio padrão */
+.radio input {
+    display: none;
+}
+
+/* Estilo base do "círculo" */
+.radio .checkmark {
+    width: 22px;
+    height: 22px;
+    border: 1px solid #b4b4b4;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 8px;
+    position: relative;
+    cursor: pointer;
+    transition: border 0.3s;
+}
+
+.radio .checkmark2 {
+    width: 22px;
+    height: 22px;
+    border: 1px solid #b4b4b4;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 8px;
+    position: relative;
+    cursor: pointer;
+    transition: border 0.3s;
+}
+
+/* Check aparece quando o radio é marcado */
+.radio input:checked + .checkmark::after {
+  content: "✔"; /* aqui entra o check */
+    font-size: 16px;
+    color: #000000;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+}
+
+.radio input:checked + .checkmark2::after {
+  content: "✔"; /* aqui entra o check */
+    font-size: 16px;
+    color: #ffffff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+}
+
+/* Exemplo de cores diferentes por classe */
+.radio.branco .checkmark {
+    background: #ffffff;
+}
+.radio.verde-claro .checkmark {
+    background: #9DC0AF;
+}
+.radio.preto .checkmark2 {
+    background: #000000;
+}
+.radio.verde-escuro .checkmark2 {
+    background: #3A614F;
+}
+
+/* Quando selecionado, borda em destaque */
+.radio input:checked + .checkmark {
+    border-color: #b4b4b4;
+}
+
+.produto-rel-card form {
+    margin-top: 12px;
+}
+
+
+.scooter1,
+.scooter2 {
+    display: none;
+}
+
+.scooter1.active,
+.scooter2.active {
+    display: block;
+}

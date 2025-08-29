@@ -1,0 +1,22 @@
+.detalhe-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.detalhe-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 420px;
+}
+
+.detalhe-content h2 {
+    font-size: 2rem;
+    color: var(--preto2);
+    font-weight: 500;
+    text-align: center;
+    margin-top: 8px;
+}

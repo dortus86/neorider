@@ -1,0 +1,216 @@
+header {
+    background: url(../img/header1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+}
+
+.navegacao ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 24px; */
+}
+
+.navegacao ul li a {
+    padding: 12px 16px;
+    color: #333333;
+    position: relative;
+}
+
+.navegacao ul li a::after{
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--preto3);
+    transition: 0.3s ease;
+}
+
+.navegacao ul li a:hover::after {
+    width: 100%;
+}
+
+.chamada {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: 160px;
+}
+
+.estrela-avaliacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.estrela-avaliacao h4 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--preto1);
+}
+
+.chamada h1 {
+    margin-top: 12px;
+    color: var(--preto1);
+    font-size: 4rem;
+    max-width: 600px;
+    text-align: end;
+    line-height: 1.1;
+}
+
+.chamada h2 {
+    margin-top: 12px;
+    color: var(--preto3);
+    font-size: 1.5rem;
+    max-width: 600px;
+    text-align: end;
+    line-height: 1.1;
+    font-weight: 500;
+}
+
+.chamada a {
+    margin-top: 48px;
+    background-color: var(--preto1);
+    color: #ffffff;
+    padding: 16px 20px;
+    border-radius: 30px;
+}
+
+.chamada a:hover {
+    background-color: var(--preto3);
+    transition: 0.3s ease;
+}
+
+#btn-mobile {
+    display: none;
+}
+
+@media (max-width: 1400px) {
+    .navegacao ul li a {
+        font-size: 0.875rem;
+        padding: 12px;
+    }
+    .chamada {
+        margin-top: 80px;
+    }
+    .chamada h1 {
+        font-size: 2.5rem;
+        max-width: 300px;
+    }
+    .chamada h2 {
+        font-size: 1rem;
+    }
+    .chamada a {
+        margin-top: 36px;
+        padding: 12px 16px;
+    }
+    .logo {
+        width: 40%;
+        height: auto;
+    }
+}
+
+@media (max-width: 1200px) {
+        .logo {
+        width: 15%;
+        height: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        background: url(../img/header2.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        background-position: 80% 0px;
+    }
+    #btn-mobile {
+        display: flex;
+        padding: 8px 16px;
+        font-size: 1rem;
+        border: none;
+        background: none;
+        cursor: pointer;
+        gap: 8px;
+    }
+    #hamburguer {
+        display: block;
+        border-top: 2px solid;
+        width: 20px;
+        color: var(--preto1);
+    }
+    #hamburguer::after, #hamburguer::before {
+        content: "";
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: var(--preto1);
+        margin-top: 5px;
+        transition: .3s;
+        position: relative;
+    }
+    #nav.active #hamburguer {
+        border-top-color: transparent;
+    }
+    #nav.active #hamburguer::before {
+        transform: rotate(135deg);
+    }
+    #nav.active #hamburguer::after {
+        transform: rotate(-135deg);
+        top: -7px;
+    }
+    #menu {
+        padding-top: 40px;
+        display: block;
+        position: absolute;
+        width: 50%;
+        top: 70px;
+        right: 0;
+        background-color: #ffffff;
+        height: 0px;
+        transition: 0.6s;
+        visibility: hidden;
+        overflow-y: hidden;
+        z-index: 1000;
+    }
+    #nav.active #menu{
+        height: calc(45vh - 70px);
+        visibility: visible;
+        overflow-y: auto;
+        border-radius: 8px 0px 0px 8px;
+    }
+    
+    #menu li a {
+        display: block;
+        padding: 16px 0;
+        margin: 0 60px;
+        border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+    }
+}
+
+@media (max-width: 650px) {
+    .chamada h1 {
+        font-size: 1.5rem;
+        max-width: 200px;
+    }
+    .chamada h2 {
+        font-size: 0.725rem;
+    }
+    .chamada a {
+        font-size: 0.875rem;
+    }
+}
